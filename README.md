@@ -1,64 +1,42 @@
-<div align="center">
+# Chaitanya Kumar
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="600" height="300" alt="AI coding gif" />
+**AI/ML · Software Engineering · Intelligent Systems**
 
-# Hi there, I'm a Passionate Developer! 👋
+I like building software that can detect problems, understand what went wrong, and help fix them.
 
-### 🚀 Engineering Student | 🤖 AI Enthusiast | 💻 C++ Coder
+Currently working on industrial AI/ML at CSI Computech and pursuing Computer Science and Engineering at SRMIST.
 
----
+## Selected Projects
 
-### 💫 About Me:
+### [PatchLoop](https://github.com/chaitanyakumar01/Patchloop)
 
-I am an engineering student with a deep passion for building tech and solving complex problems. I have recently transitioned into the exciting world of **Artificial Intelligence**, while continuing to sharpen my core programming skills in C++.
+AI-powered code repair agent that executes, diagnoses, repairs, and validates Python code in isolated Docker environments.
 
-<br>
+`Python` `FastAPI` `Docker` `Qwen`
 
-🤖 **AI & Data Science Journey:**
-Currently exploring the foundations of AI. I am comfortable with **Python** and using powerful libraries like **Pandas** and **NumPy** for data manipulation.
+*Currently in development.*
 
-💻 **DSA Grind:**
-Actively mastering **Data Structures & Algorithms in C++**, following Striver's DSA sheet to build strong problem-solving logic.
+### [Optimus](https://github.com/chaitanyakumar01/Optimus)
 
-🌱 **Learning Next:**
-Diving into databases, specifically learning **MySQL** to manage data effectively.
+Real-time computer vision system for mobile phone detection and automated incident alerts.
 
-🛠️ **Open for collaboration:**
-Always open to beginner-friendly projects to learn and grow together.
+`Python` `YOLOv8` `OpenCV` `Telegram API`
 
-<br>
+## Technical Stack
 
----
+| Domain | Technologies |
+| :--- | :--- |
+| Languages | Python, C++, TypeScript, SQL |
+| AI/ML | Scikit-learn, PyTorch, OpenCV, Pandas, NumPy |
+| Backend | FastAPI, Node.js, Express.js, MongoDB |
+| Engineering | Docker, Git, GitHub Actions, Pytest |
 
-### 🛠️ My Tech Stack
+## Currently Working On
 
-<img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++"/>
-<img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python"/>
-
-<img src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-<img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-
-<img src="https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-<img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-
-<br>
-<br>
+- Industrial data pipelines and anomaly detection
+- Autonomous AI code repair systems
+- Reliable backend engineering
 
 ---
 
-### 🤝 Connect With Me
-
-<a href="https://www.linkedin.com/in/chaitanya-kumar-485b49369/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-
-<a href="chaitanyabyname@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-
-<br>
-<br>
-
-🔍 **Always curious • Always learning**
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/chaitanyakumar01/) · [Email](mailto:chaitanyabyname@gmail.com)
