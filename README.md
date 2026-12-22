@@ -1,42 +1,29 @@
-# Chaitanya Kumar
+![Chaitanya Kumar — Machine learning and software engineering](./signal.svg)
 
-**AI/ML · Software Engineering · Intelligent Systems**
+A machine draws more current than usual. A Python test starts failing. In both cases, the first question I ask is **what changed?**
 
-I like building software that can detect problems, understand what went wrong, and help fix them.
+I'm a Computer Science student at **SRMIST** (2028) and an **AI/ML intern at CSI Computech**. I work on data pipelines and anomaly detection for industrial equipment.
 
-Currently working on industrial AI/ML at CSI Computech and pursuing Computer Science and Engineering at SRMIST.
+[LinkedIn](https://www.linkedin.com/in/chaitanyakumar01/) · [LeetCode](https://leetcode.com/u/6c8EHqnM6D/) · [Repositories](https://github.com/chaitanyakumar01?tab=repositories)
 
-## Selected Projects
+## [PatchLoop](https://github.com/chaitanyakumar01/Patchloop) · In development
 
-### [PatchLoop](https://github.com/chaitanyakumar01/Patchloop)
+I wanted to see whether an AI-generated fix could pass the same check that exposed the bug. So I built PatchLoop to run Python code in Docker, ask Qwen for a patch and rerun the check on a temporary copy.
 
-AI-powered code repair agent that executes, diagnoses, repairs, and validates Python code in isolated Docker environments.
+[![Illustrative repair example. A failing increment test passes after a one-line fix.](./repair.svg)](https://github.com/chaitanyakumar01/Patchloop)
 
-`Python` `FastAPI` `Docker` `Qwen`
+The test files stay protected. You can inspect the diff, download the repaired project or open a draft pull request for review.
 
-*Currently in development.*
+`Python` `FastAPI` `Docker` `Qwen` `GitHub API`
 
-### [Optimus](https://github.com/chaitanyakumar01/Optimus)
+## [Optimus](https://github.com/chaitanyakumar01/Optimus) · Computer vision
 
-Real-time computer vision system for mobile phone detection and automated incident alerts.
+A phone can appear in hundreds of consecutive video frames. Should every frame trigger an alert?
 
-`Python` `YOLOv8` `OpenCV` `Telegram API`
+I built a phone detector with YOLOv8 and OpenCV, then added a cooldown so repeated detections don't flood the invigilator's Telegram inbox.
 
-## Technical Stack
-
-| Domain | Technologies |
-| :--- | :--- |
-| Languages | Python, C++, TypeScript, SQL |
-| AI/ML | Scikit-learn, PyTorch, OpenCV, Pandas, NumPy |
-| Backend | FastAPI, Node.js, Express.js, MongoDB |
-| Engineering | Docker, Git, GitHub Actions, Pytest |
-
-## Currently Working On
-
-- Industrial data pipelines and anomaly detection
-- Autonomous AI code repair systems
-- Reliable backend engineering
+`Python` `YOLOv8` `OpenCV` `Telegram Bot API`
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/chaitanyakumar01/) · [Email](mailto:chaitanyabyname@gmail.com)
+**Open to internships** in machine learning, backend development and developer tools. [Get in touch on LinkedIn ↗](https://www.linkedin.com/in/chaitanyakumar01/)
